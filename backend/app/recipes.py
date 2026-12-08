@@ -1,0 +1,21 @@
+# Recipe -> ingredient keywords (matched against product names)
+RECIPES = {
+    "Paneer Butter Masala": {"emoji": "🍛", "desc": "Rich, creamy North Indian curry.",
+        "ingredients": ["Paneer", "Tomato", "Onion", "Butter", "Milk"]},
+    "Veg Fried Rice": {"emoji": "🍚", "desc": "Quick Indo-Chinese weeknight dinner.",
+        "ingredients": ["Rice", "Carrot", "Onion", "Potato", "Oil"]},
+    "Masala Omelette": {"emoji": "🍳", "desc": "Spicy protein-packed breakfast.",
+        "ingredients": ["Eggs", "Onion", "Tomato", "Oil", "Bread"]},
+    "Aloo Paratha": {"emoji": "🫓", "desc": "Stuffed flatbread with curd.",
+        "ingredients": ["Atta", "Potato", "Curd", "Butter"]},
+    "Fruit Salad": {"emoji": "🥗", "desc": "Fresh, healthy, no cooking.",
+        "ingredients": ["Banana", "Apple", "Orange", "Milk"]},
+    "Dal Tadka": {"emoji": "🍲", "desc": "Comfort food with steamed rice.",
+        "ingredients": ["Dal", "Onion", "Tomato", "Rice", "Oil"]},
+    "Vegetable Biryani": {"emoji": "🍛", "desc": "Fragrant basmati rice with vegetables and biryani spices.",
+        "ingredients": ["Basmati Rice", "Potato", "Carrot", "Onion", "Curd", "Biryani Masala", "Sunflower Oil"]},
+    "Chicken Biryani": {"emoji": "🍛", "desc": "Layered basmati rice, chicken, curd and aromatic biryani masala.",
+        "ingredients": ["Basmati Rice", "Fresh Chicken", "Onion", "Curd", "Biryani Masala", "Sunflower Oil"]},
+    "Soya Chunks Curry": {"emoji": "🍲", "desc": "A hearty soya curry with tomato and everyday spices.",
+        "ingredients": ["Soya Chunks", "Tomato", "Onion", "Curd", "Sunflower Oil"]},
+}
